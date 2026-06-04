@@ -1,0 +1,57 @@
+# Compiled C/C++ files
+*.o
+*.out
+*.exe
+*.a
+*.so
+lexer
+Ctester.out
+
+# IDE and Virtual Environment files
+.vscode/
+.idea/
+.DS_Store
+Antlr_enviro/
+*env/
+venv/
+.venv/
+
+# Java / Maven build output
+target/
+*.class
+*.jar
+*.war
+*.ear
+.mvn/wrapper/maven-wrapper.jar
+
+# Flex/Lex generated files
+lex.yy.c
+
+# ANTLR4 generated files (as they are built from .g4 files)
+*.tokens
+*.interp
+C2105152Lexer.h
+C2105152Lexer.cpp
+C2105152Parser.h
+C2105152Parser.cpp
+C2105152BaseListener.h
+C2105152BaseListener.cpp
+C2105152Listener.h
+C2105152Listener.cpp
+C2105152BaseVisitor.h
+C2105152BaseVisitor.cpp
+C2105152Visitor.h
+C2105152Visitor.cpp
+C8086Lexer.java
+C8086Parser.java
+C8086BaseListener.java
+C8086Listener.java
+C8086BaseVisitor.java
+C8086Visitor.java
+
+# Compiler Output files (e.g. log output, AST outputs, error reports)
+output/
+*_log.txt
+*_token.txt
+*_error.txt
+report.txt
